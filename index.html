@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skyline Realty | Luxury Real Estate & Property Consultants Delhi NCR</title>
+    <meta name="description" content="Discover ultra-luxury villas, premium apartments, commercial spaces, and farmhouses in Delhi NCR with Skyline Realty. Trusted by NRIs and luxury buyers.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            50: '#fbf7ee',
+                            100: '#f4e6cd',
+                            200: '#e8cd9c',
+                            300: '#dbb06b',
+                            400: '#cf9643',
+                            500: '#c58435',
+                            600: '#aa692a',
+                            700: '#8e5223',
+                            800: '#73401f',
+                            900: '#5e341c',
+                        },
+                        dark: {
+                            900: '#0B0B0B',
+                            800: '#121212',
+                            700: '#1C1C1C',
+                            600: '#282828',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Cormorant Garamond', 'serif'],
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #0B0B0B;
+            color: #F5F5F5;
+            overflow-x: hidden;
+        }
+        .glass {
+            background: rgba(20, 20, 20, 0.65);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .glass-light {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(219, 176, 107, 0.1);
+        }
+        .gold-gradient {
+            background: linear-gradient(135deg, #dbb06b 0%, #aa692a 100%);
+        }
+        .gold-text-gradient {
+            background: linear-gradient(135deg, #f4e6cd 0%, #dbb06b 50%, #aa692a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #0B0B0B;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #dbb06b;
+            border-radius: 3px;
+        }
+        /* Smooth scale for gallery */
+        .gallery-img {
+            transition: transform 0.7s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+        .gallery-card:hover .gallery-img {
+            transform: scale(1.08);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold-400 selection:text-black">
+
+    <a href="https://wa.me/919999999999?text=I%20am%20interested%20in%20Skyline%20Realty%20luxury%20properties.%20Please%20share%20details." 
+       target="_blank" 
+       rel="noopener"
+       class="fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 bg-[#25D366] text-white rounded-full shadow-2xl transition-transform duration-300 hover:scale-110 active:scale-95 group"
+       aria-label="Contact us on WhatsApp">
+        <i class="fab fa-whatsapp text-2xl"></i>
+        <span class="absolute right-16 bg-[#25D366] text-white text-xs font-semibold px-3 py-1.5 rounded-lg opacity-0 pointer-events-none transition-opacity duration-300 group-hover:opacity-100 whitespace-nowrap shadow-md">
+            Chat with Luxury Expert
+        </span>
+    </a>
+
+    <header class="fixed top-0 left-0 w-full z-40 transition-all duration-300 glass" id="main-header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 sm:h-24 flex items-center justify-between">
+            <a href="#" class="flex flex-col tracking-wider">
+                <span class="font-serif text-2xl sm:text-3xl font-bold text-white tracking-widest leading-none">SKYLINE</span>
+                <span class="text-[9px] sm:text-[10px] font-sans tracking-[0.4em] text-gold-300 font-semibold mt-1">REALTY</span>
+            </a>
+
+            <nav class="hidden lg:flex items-center space-x-8 text-xs font-semibold uppercase tracking-widest text-gray-300">
+                <a href="#" class="hover:text-gold-300 transition-colors text-white">Home</a>
+                <a href="#about" class="hover:text-gold-300 transition-colors">About</a>
+                <a href="#properties" class="hover:text-gold-300 transition-colors">Properties</a>
+                <a href="#investment" class="hover:text-gold-300 transition-colors">Investment</a>
+                <a href="#gallery" class="hover:text-gold-300 transition-colors">Gallery</a>
+                <a href="#faq" class="hover:text-gold-300 transition-colors">FAQ</a>
+                <a href="#contact" class="hover:text-gold-300 transition-colors">Contact</a>
+            </nav>
+
+            <div class="hidden lg:flex items-center space-x-4">
+                <a href="tel:+919999999999" class="text-xs uppercase tracking-widest font-semibold text-gold-300 hover:text-white transition-colors">
+                    <i class="fas fa-phone-alt mr-2 text-xs"></i>+91 99999 99999
+                </a>
+                <a href="#contact" class="gold-gradient text-black font-semibold text-xs uppercase tracking-widest px-5 py-3 rounded-none hover:bg-none hover:text-gold-300 hover:ring-1 hover:ring-gold-300 transition-all duration-300">
+                    Enquire Now
+                </a>
+            </div>
+
+            <button class="lg:hidden text-white focus:outline-none" id="menu-toggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars text-xl" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <div class="hidden lg:hidden w-full glass border-t border-white/5 transition-all duration-300" id="mobile-menu">
+            <div class="px-6 py-6 space-y-4 flex flex-col uppercase tracking-widest text-xs font-medium text-gray-300">
+                <a href="#" class="hover:text-gold-300 py-2 border-b border-white/5">Home</a>
+                <a href="#about" class="hover:text-gold-300 py-2 border-b border-white/5">About</a>
+                <a href="#properties" class="hover:text-gold-300 py-2 border-b border-white/5">Properties</a>
+                <a href="#investment" class="hover:text-gold-300 py-2 border-b border-white/5">Investment</a>
+                <a href="#gallery" class="hover:text-gold-300 py-2 border-b border-white/5">Gallery</a>
+                <a href="#faq" class="hover:text-gold-300 py-2 border-b border-white/5">FAQ</a>
+                <a href="#contact" class="hover:text-gold-300 py-2 pb-4">Contact</a>
+                <div class="pt-2 flex flex-col gap-4">
+                    <a href="tel:+919999999999" class="text-gold-300 font-semibold"><i class="fas fa-phone-alt mr-2"></i>+91 99999 99999</a>
+                    <a href="#contact" class="gold-gradient text-black text-center font-semibold py-3">Enquire Now</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative min-h-screen flex items-center justify-center pt-24 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1920&q=80" 
+                 alt="Luxury Real Estate Background" 
+                 class="w-full h-full object-cover object-center transform scale-105 animate-[pulse_8s_infinite_alternate]" />
+            <div class="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-transparent to-black/50"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-12 md:py-24">
+            <div class="max-w-3xl lg:max-w-4xl">
+                <span class="text-gold-300 font-semibold tracking-[0.4em] text-xs sm:text-sm uppercase block mb-4 animate-fade-in">
+                    Delhi NCR's Premier Property Consultant
+                </span>
+                <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-light text-white mb-6 leading-tight tracking-wide">
+                    Find Your <br><span class="font-normal italic gold-text-gradient">Dream Property</span>
+                </h1>
+                <p class="text-gray-300 text-sm sm:text-base lg:text-lg font-light tracking-wide mb-10 max-w-2xl leading-relaxed">
+                    Exclusive ultra-luxury residential spaces, premium investment commercial properties, and bespoke farmhouses designed for global elites and NRI investors.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 sm:gap-6">
+                    <a href="#properties" class="gold-gradient text-black font-semibold text-xs uppercase tracking-widest px-8 py-4 text-center shadow-lg hover:shadow-gold-500/20 hover:brightness-110 transition-all duration-300 flex items-center justify-center gap-2">
+                        Search Property <i class="fas fa-search text-xs"></i>
+                    </a>
+                    <a href="#contact" class="glass text-white font-semibold text-xs uppercase tracking-widest px-8 py-4 text-center border border-gold-300/30 hover:border-gold-300 transition-all duration-300">
+                        Schedule Consultation
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10 hidden sm:flex flex-col items-center gap-2 text-gray-500 text-[10px] tracking-[0.3em] uppercase">
+            <span>Scroll Down</span>
+            <div class="w-[1px] h-12 bg-gradient-to-b from-gold-300 to-transparent animate-bounce mt-1"></div>
+        </div>
+    </section>
+
+    <section class="relative z-20 -mt-16 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="glass grid grid-cols-2 md:grid-cols-4 divide-y-0 divide-x-0 md:divide-x divide-white/5 bg-dark-800/90 shadow-2xl p-6 sm:p-8 md:p-10 gap-y-8 md:gap-y-0">
+            <div class="text-center p-2">
+                <p class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold gold-text-gradient mb-2">1000+</p>
+                <p class="text-gray-400 font-medium uppercase tracking-widest text-[10px] sm:text-xs">Properties Sold</p>
+            </div>
+            <div class="text-center p-2">
+                <p class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold gold-text-gradient mb-2">500+</p>
+                <p class="text-gray-400 font-medium uppercase tracking-widest text-[10px] sm:text-xs">Happy Clients</p>
+            </div>
+            <div class="text-center p-2">
+                <p class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold gold-text-gradient mb-2">10+ Yrs</p>
+                <p class="text-gray-400 font-medium uppercase tracking-widest text-[10px] sm:text-xs">Experience</p>
+            </div>
+            <div class="text-center p-2">
+                <p class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold gold-text-gradient mb-1">4.9 <span class="text-xl sm:text-2xl text-gold-300">★</span></p>
+                <p class="text-gray-400 font-medium uppercase tracking-widest text-[10px] sm:text-xs">Client Rating</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 sm:py-32 bg-dark-900 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+                <div class="lg:col-span-5 order-2 lg:order-1">
+                    <span class="text-gold-300 font-semibold tracking-[0.3em] text-xs uppercase block mb-3">Legacy of Excellence</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-light text-white mb-6 leading-tight">
+                        Redefining Living in <br><span class="italic font-normal text-gold-300">Delhi NCR</span>
+                    </h2>
+                    <p class="text-gray-400 text-sm sm:text-base font-light tracking-wide leading-relaxed mb-6">
+                        Skyline Realty is the premier partner for elite real estate investments across Delhi, Gurugram, and Noida. We curate an ultra-exclusive portfolio catering specifically to discerning global citizens, corporate tycoons, and NRI clients seeking optimal yields and unparalleled sophistication.
+                    </p>
+                    <p class="text-gray-400 text-sm sm:text-base font-light tracking-wide leading-relaxed mb-8">
+                        With over a decade of verified transaction dominance, our bespoke approach aligns institutional due diligence with premium lifestyle goals to match you with architectural masterpieces.
+                    </p>
+                    <a href="#contact" class="inline-flex items-center gap-4 text-xs font-semibold uppercase tracking-[0.2em] text-gold-300 group hover:text-white transition-colors">
+                        Discover More Portfolio <span class="group-hover:translate-x-2 transition-transform">&rarr;</span>
+                    </a>
+                </div>
+
+                <div class="lg:col-span-7 order-1 lg:order-2 grid grid-cols-12 gap-4 relative">
+                    <div class="col-span-8 overflow-hidden rounded-none shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" 
+                             alt="Luxury Living Room Design" 
+                             class="w-full h-72 sm:h-96 object-cover object-center transform hover:scale-105 transition-transform duration-700" />
+                    </div>
+                    <div class="col-span-4 overflow-hidden rounded-none shadow-2xl pt-12">
+                        <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=600&q=80" 
+                             alt="Luxury Bathroom Design" 
+                             class="w-full h-60 sm:h-80 object-cover object-center transform hover:scale-105 transition-transform duration-700" />
+                    </div>
+                    <div class="absolute -bottom-4 -left-4 w-24 h-24 border-b-2 border-l-2 border-gold-300/30 -z-10"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="properties" class="py-20 sm:py-32 bg-dark-800 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-24">
+                <span class="text-gold-300 font-semibold tracking-[0.3em] text-xs uppercase block mb-3">Curated Portfolio</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-light text-white mb-4">
+                    Featured <span class="italic font-normal text-gold-300">Properties</span>
+                </h2>
+                <div class="w-16 h-[1px] bg-gold-300 mx-auto mt-6 mb-4"></div>
+                <p class="text-gray-400 text-sm font-light tracking-wide max-w-xl mx-auto">
+                    Handpicked premier real estate properties offering the optimal blend of legacy architectural luxury, prominent locations, and strategic investment returns.
+                </p>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-4 mb-12" id="property-filters">
+                <button data-filter="all" class="px-5 py-2.5 text-xs font-semibold uppercase tracking-wider rounded-none transition-all glass gold-gradient text-black">All Properties</button>
+                <button data-filter="villa" class="px-5 py-2.5 text-xs font-semibold uppercase tracking-wider rounded-none transition-all glass text-gray-400 hover:text-white">Luxury Villas</button>
+                <button data-filter="apartment" class="px-5 py-2.5 text-xs font-semibold uppercase tracking-wider rounded-none transition-all glass text-gray-400 hover:text-white">Apartments</button>
+                <button data-filter="floor" class="px-5 py-2.5 text-xs font-semibold uppercase tracking-wider rounded-none transition-all glass text-gray-400 hover:text-white">Builder Floors</button>
+                <button data-filter="commercial" class="px-5 py-2.5 text-xs font-semibold uppercase tracking-wider rounded-none transition-all glass text-gray-400 hover:text-white">Commercial</button>
+                <button data-filter="farmhouse" class="px-5 py-2.5 text-xs font-semibold uppercase tracking-wider rounded-none transition-all glass text-gray-400 hover:text-white">Farmhouses</button>
+                <button data-filter="plot" class="px-5 py-2.5 text-xs font-semibold uppercase tracking-wider rounded-none transition-all glass text-gray-400 hover:text-white">Plots</button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="property-grid">
+                
+                <div class="glass-light flex flex-col group transition-all duration-300 hover:translate-y-[-4px]" data-category="villa">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80" alt="The Grand Amaltas Villa" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" />
+                        <span class="absolute top-4 left-4 glass text-[10px] tracking-widest font-semibold uppercase px-3 py-1.5 text-gold-300 border border-gold-300/20">Villa</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-serif text-xl font-normal text-white mb-1 group-hover:text-gold-300 transition-colors">The Grand Amaltas Villa</h3>
+                            <p class="text-xs text-gray-500 mb-4"><i class="fas fa-map-marker-alt text-gold-400 mr-1.5"></i>Lutyens, New Delhi</p>
+                            <p class="font-serif text-2xl font-bold text-gold-300 mb-5">₹45.00 Cr</p>
+                            
+                            <div class="grid grid-cols-3 gap-4 py-4 border-t border-white/5 text-gray-400 text-xs mb-6">
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Area</span><i class="fas fa-vector-square mr-1.5 text-gold-400"></i>8,500 SqFt</div>
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Bedrooms</span><i class="fas fa-bed mr-1.5 text-gold-400"></i>5 BHK</div>
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Bathrooms</span><i class="fas fa-bath mr-1.5 text-gold-400"></i>6 Baths</div>
+                            </div>
+                        </div>
+                        <a href="#contact" class="block text-center glass border border-white/10 hover:border-gold-300 text-xs text-white uppercase font-semibold tracking-widest py-3 transition-colors">View Details</a>
+                    </div>
+                </div>
+
+                <div class="glass-light flex flex-col group transition-all duration-300 hover:translate-y-[-4px]" data-category="apartment">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80" alt="Skyline Ultra Penthouse" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" />
+                        <span class="absolute top-4 left-4 glass text-[10px] tracking-widest font-semibold uppercase px-3 py-1.5 text-gold-300 border border-gold-300/20">Apartment</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-serif text-xl font-normal text-white mb-1 group-hover:text-gold-300 transition-colors">Skyline Ultra Penthouse</h3>
+                            <p class="text-xs text-gray-500 mb-4"><i class="fas fa-map-marker-alt text-gold-400 mr-1.5"></i>Golf Course Road, Gurugram</p>
+                            <p class="font-serif text-2xl font-bold text-gold-300 mb-5">₹14.50 Cr</p>
+                            
+                            <div class="grid grid-cols-3 gap-4 py-4 border-t border-white/5 text-gray-400 text-xs mb-6">
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Area</span><i class="fas fa-vector-square mr-1.5 text-gold-400"></i>5,200 SqFt</div>
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Bedrooms</span><i class="fas fa-bed mr-1.5 text-gold-400"></i>4 BHK</div>
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Bathrooms</span><i class="fas fa-bath mr-1.5 text-gold-400"></i>5 Baths</div>
+                            </div>
+                        </div>
+                        <a href="#contact" class="block text-center glass border border-white/10 hover:border-gold-300 text-xs text-white uppercase font-semibold tracking-widest py-3 transition-colors">View Details</a>
+                    </div>
+                </div>
+
+                <div class="glass-light flex flex-col group transition-all duration-300 hover:translate-y-[-4px]" data-category="floor">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80" alt="Imperial Builder Floor" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" />
+                        <span class="absolute top-4 left-4 glass text-[10px] tracking-widest font-semibold uppercase px-3 py-1.5 text-gold-300 border border-gold-300/20">Builder Floor</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-serif text-xl font-normal text-white mb-1 group-hover:text-gold-300 transition-colors">Imperial Luxury Floor</h3>
+                            <p class="text-xs text-gray-500 mb-4"><i class="fas fa-map-marker-alt text-gold-400 mr-1.5"></i>Defense Colony, New Delhi</p>
+                            <p class="font-serif text-2xl font-bold text-gold-300 mb-5">₹9.75 Cr</p>
+                            
+                            <div class="grid grid-cols-3 gap-4 py-4 border-t border-white/5 text-gray-400 text-xs mb-6">
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Area</span><i class="fas fa-vector-square mr-1.5 text-gold-400"></i>3,600 SqFt</div>
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Bedrooms</span><i class="fas fa-bed mr-1.5 text-gold-400"></i>4 BHK</div>
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Bathrooms</span><i class="fas fa-bath mr-1.5 text-gold-400"></i>4 Baths</div>
+                            </div>
+                        </div>
+                        <a href="#contact" class="block text-center glass border border-white/10 hover:border-gold-300 text-xs text-white uppercase font-semibold tracking-widest py-3 transition-colors">View Details</a>
+                    </div>
+                </div>
+
+                <div class="glass-light flex flex-col group transition-all duration-300 hover:translate-y-[-4px]" data-category="commercial">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt="Corporate Tech Tower Office" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" />
+                        <span class="absolute top-4 left-4 glass text-[10px] tracking-widest font-semibold uppercase px-3 py-1.5 text-gold-300 border border-gold-300/20">Commercial</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-serif text-xl font-normal text-white mb-1 group-hover:text-gold-300 transition-colors">Corporate Grade-A Office</h3>
+                            <p class="text-xs text-gray-500 mb-4"><i class="fas fa-map-marker-alt text-gold-400 mr-1.5"></i>Sector 62, Noida</p>
+                            <p class="font-serif text-2xl font-bold text-gold-300 mb-5">₹18.20 Cr</p>
+                            
+                            <div class="grid grid-cols-3 gap-4 py-4 border-t border-white/5 text-gray-400 text-xs mb-6">
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Area</span><i class="fas fa-vector-square mr-1.5 text-gold-400"></i>12,000 SqFt</div>
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Type</span><i class="fas fa-building mr-1.5 text-gold-400"></i>Office</div>
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Status</span><i class="fas fa-check-circle mr-1.5 text-gold-400"></i>Leased</div>
+                            </div>
+                        </div>
+                        <a href="#contact" class="block text-center glass border border-white/10 hover:border-gold-300 text-xs text-white uppercase font-semibold tracking-widest py-3 transition-colors">View Details</a>
+                    </div>
+                </div>
+
+                <div class="glass-light flex flex-col group transition-all duration-300 hover:translate-y-[-4px]" data-category="farmhouse">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=80" alt="The Sanctuary Estate Farmhouse" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" />
+                        <span class="absolute top-4 left-4 glass text-[10px] tracking-widest font-semibold uppercase px-3 py-1.5 text-gold-300 border border-gold-300/20">Farmhouse</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-serif text-xl font-normal text-white mb-1 group-hover:text-gold-300 transition-colors">The Sanctuary Estate</h3>
+                            <p class="text-xs text-gray-500 mb-4"><i class="fas fa-map-marker-alt text-gold-400 mr-1.5"></i>Radhey Mohan Drive, New Delhi</p>
+                            <p class="font-serif text-2xl font-bold text-gold-300 mb-5">₹62.00 Cr</p>
+                            
+                            <div class="grid grid-cols-3 gap-4 py-4 border-t border-white/5 text-gray-400 text-xs mb-6">
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Area</span><i class="fas fa-vector-square mr-1.5 text-gold-400"></i>2.5 Acres</div>
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Bedrooms</span><i class="fas fa-bed mr-1.5 text-gold-400"></i>6 BHK</div>
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Bathrooms</span><i class="fas fa-bath mr-1.5 text-gold-400"></i>7 Baths</div>
+                            </div>
+                        </div>
+                        <a href="#contact" class="block text-center glass border border-white/10 hover:border-gold-300 text-xs text-white uppercase font-semibold tracking-widest py-3 transition-colors">View Details</a>
+                    </div>
+                </div>
+
+                <div class="glass-light flex flex-col group transition-all duration-300 hover:translate-y-[-4px]" data-category="plot">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80" alt="Premium Residential Urban Land" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" />
+                        <span class="absolute top-4 left-4 glass text-[10px] tracking-widest font-semibold uppercase px-3 py-1.5 text-gold-300 border border-gold-300/20">Plot</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-serif text-xl font-normal text-white mb-1 group-hover:text-gold-300 transition-colors">Premium Residential Urban Land</h3>
+                            <p class="text-xs text-gray-500 mb-4"><i class="fas fa-map-marker-alt text-gold-400 mr-1.5"></i>DLF Phase 2, Gurugram</p>
+                            <p class="font-serif text-2xl font-bold text-gold-300 mb-5">₹11.25 Cr</p>
+                            
+                            <div class="grid grid-cols-3 gap-4 py-4 border-t border-white/5 text-gray-400 text-xs mb-6">
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Area</span><i class="fas fa-vector-square mr-1.5 text-gold-400"></i>500 SqYds</div>
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Facing</span><i class="fas fa-compass mr-1.5 text-gold-400"></i>North-East</div>
+                                <div><span class="block text-gray-600 uppercase text-[9px] font-bold tracking-wider mb-1">Gated</span><i class="fas fa-shield-alt mr-1.5 text-gold-400"></i>Yes</div>
+                            </div>
+                        </div>
+                        <a href="#contact" class="block text-center glass border border-white/10 hover:border-gold-300 text-xs text-white uppercase font-semibold tracking-widest py-3 transition-colors">View Details</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 sm:py-32 bg-dark-900 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                
+                <div class="lg:col-span-4">
+                    <span class="text-gold-300 font-semibold tracking-[0.3em] text-xs uppercase block mb-3">Our Core Advantages</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-light text-white mb-6 leading-tight">
+                        Why Choose <br><span class="italic font-normal text-gold-300">Skyline Realty</span>
+                    </h2>
+                    <div class="w-12 h-[1px] bg-gold-300 mb-6"></div>
+                    <p class="text-gray-400 text-sm font-light tracking-wide leading-relaxed">
+                        We blend refined high-end market insights with operational transactional discipline, providing an uncompromised gold-standard real estate experience.
+                    </p>
+                </div>
+
+                <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                    <div class="glass p-6 flex flex-col justify-between border border-white/5 hover:border-gold-300/30 transition-colors">
+                        <div class="text-gold-300 text-2xl mb-6"><i class="fas fa-shield-alt"></i></div>
+                        <div>
+                            <h3 class="font-serif text-lg font-medium text-white mb-2">Verified Properties</h3>
+                            <p class="text-gray-400 text-xs font-light leading-relaxed">100% strictly vetted asset options mitigating title and operational risks completely.</p>
+                        </div>
+                    </div>
+                    <div class="glass p-6 flex flex-col justify-between border border-white/5 hover:border-gold-300/30 transition-colors">
+                        <div class="text-gold-300 text-2xl mb-6"><i class="fas fa-gavel"></i></div>
+                        <div>
+                            <h3 class="font-serif text-lg font-medium text-white mb-2">Legal Assistance</h3>
+                            <p class="text-gray-400 text-xs font-light leading-relaxed">End-to-end transparent advisory managed by veteran premium real estate lawyers.</p>
+                        </div>
+                    </div>
+                    <div class="glass p-6 flex flex-col justify-between border border-white/5 hover:border-gold-300/30 transition-colors">
+                        <div class="text-gold-300 text-2xl mb-6"><i class="fas fa-hand-holding-usd"></i></div>
+                        <div>
+                            <h3 class="font-serif text-lg font-medium text-white mb-2">Home Loan Support</h3>
+                            <p class="text-gray-400 text-xs font-light leading-relaxed">Exclusive strategic fast-track alliances with elite institutional banking partners.</p>
+                        </div>
+                    </div>
+                    <div class="glass p-6 flex flex-col justify-between border border-white/5 hover:border-gold-300/30 transition-colors">
+                        <div class="text-gold-300 text-2xl mb-6"><i class="fas fa-chart-line"></i></div>
+                        <div>
+                            <h3 class="font-serif text-lg font-medium text-white mb-2">Investment Guidance</h3>
+                            <p class="text-gray-400 text-xs font-light leading-relaxed">Sophisticated, yield-focused advisory tailored for capital preservation and growth.</p>
+                        </div>
+                    </div>
+                    <div class="glass p-6 flex flex-col justify-between border border-white/5 hover:border-gold-300/30 transition-colors">
+                        <div class="text-gold-300 text-2xl mb-6"><i class="fas fa-car-side"></i></div>
+                        <div>
+                            <h3 class="font-serif text-lg font-medium text-white mb-2">Private Site Visits</h3>
+                            <p class="text-gray-400 text-xs font-light leading-relaxed">Bespoke luxury multi-location tours configured around personal executive timelines.</p>
+                        </div>
+                    </div>
+                    <div class="glass p-6 flex flex-col justify-between border border-white/5 hover:border-gold-300/30 transition-colors">
+                        <div class="text-gold-300 text-2xl mb-6"><i class="fas fa-headset"></i></div>
+                        <div>
+                            <h3 class="font-serif text-lg font-medium text-white mb-2">24/7 Elite Support</h3>
+                            <p class="text-gray-400 text-xs font-light leading-relaxed">Dedicated concierge desk serving round-the-clock timelines of NRI asset stakeholders.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-20 sm:py-32 bg-dark-800 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-gold-300 font-semibold tracking-[0.3em] text-xs uppercase block mb-3">Architectural Grandeur</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-light text-white mb-4">
+                    Property <span class="italic font-normal text-gold-300">Gallery</span>
+                </h2>
+                <div class="w-16 h-[1px] bg-gold-300 mx-auto mt-6"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4 auto-rows-[240px]">
+                
+                <div class="lg:col-span-4 lg:row-span-2 gallery-card relative overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Interior Architecture" class="w-full h-full object-cover gallery-img" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex items-end">
+                        <p class="font-serif text-lg text-white uppercase tracking-wider">Bespoke Interieur Luxe</p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-8 gallery-card relative overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" alt="Estate Facade" class="w-full h-full object-cover gallery-img" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex items-end">
+                        <p class="font-serif text-lg text-white uppercase tracking-wider">Grand Manor Facade</p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 gallery-card relative overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="Infinity Pool Oasis" class="w-full h-full object-cover gallery-img" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex items-end">
+                        <p class="font-serif text-lg text-white uppercase tracking-wider">Infinity Pool Oasis</p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-3 gallery-card relative overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80" alt="Minimalist Lounge Design" class="w-full h-full object-cover gallery-img" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex items-end">
+                        <p class="font-serif text-lg text-white uppercase tracking-wider">Minimalist Master Suite</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="investment" class="py-20 sm:py-32 bg-dark-900 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glass p-8 sm:p-12 md:p-16 relative overflow-hidden border border-gold-300/10">
+                <div class="absolute top-0 right-0 w-96 h-96 bg-gold-500/5 rounded-full filter blur-3xl -z-10"></div>
+                
+                <div class="max-w-3xl">
+                    <span class="text-gold-300 font-semibold tracking-[0.3em] text-xs uppercase block mb-3">Strategic Wealth Creation</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-light text-white mb-6 leading-tight">
+                        Premium High-Yield <br><span class="italic font-normal text-gold-300">Investment Opportunities</span>
+                    </h2>
+                    <p class="text-gray-400 text-sm sm:text-base font-light tracking-wide leading-relaxed mb-8">
+                        Delhi NCR remains the supreme vector for real estate capital appreciation in India. We present high-liquidity pre-leased commercial corporate setups, pre-launch commercial high-street equity stakes, and high-growth destination land banks optimized strictly for high-net-worth individual portfolios and global NRI remittances.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-10">
+                        <div class="flex items-start gap-4">
+                            <div class="text-gold-300 mt-1"><i class="fas fa-check-circle"></i></div>
+                            <div>
+                                <h4 class="font-medium text-white text-sm uppercase tracking-wider mb-1">Pre-Leased Commercial Units</h4>
+                                <p class="text-xs text-gray-500">Immediate, assured monthly ROI yields reaching up to 8.5% with top multinational brands.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="text-gold-300 mt-1"><i class="fas fa-check-circle"></i></div>
+                            <div>
+                                <h4 class="font-medium text-white text-sm uppercase tracking-wider mb-1">Exclusive Sovereign NRI Desk</h4>
+                                <p class="text-xs text-gray-500">Fully compliant structural frameworks aligned flawlessly with FEMA and RBI parameters.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="inline-block gold-gradient text-black font-semibold text-xs uppercase tracking-widest px-8 py-4 transition-transform hover:scale-[1.02]">
+                        Request Investment Catalog
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 sm:py-32 bg-dark-800 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-24">
+                <span class="text-gold-300 font-semibold tracking-[0.3em] text-xs uppercase block mb-3">Patron Reviews</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-light text-white mb-4">
+                    Trusted by <span class="italic font-normal text-gold-300">Global Elites</span>
+                </h2>
+                <div class="w-16 h-[1px] bg-gold-300 mx-auto mt-6"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="glass p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-gold-300 text-xs gap-1 mb-6">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-gray-300 text-sm font-light italic leading-relaxed tracking-wide mb-8">
+                            "Skyline Realty streamlined our ultra-high net worth portfolio diversification into Gurugram's commercial spaces. Their absolute legal clarity and premium transaction management are unparalleled."
+                        </p>
+                    </div>
+                    <div class="border-t border-white/5 pt-4 flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-dark-600 flex items-center justify-center font-bold text-gold-300 text-sm">RK</div>
+                        <div>
+                            <h4 class="text-white text-xs font-semibold uppercase tracking-wider">Rajesh Kumar</h4>
+                            <p class="text-[10px] text-gray-500">Managing Director, Techcorp Global</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-gold-300 text-xs gap-1 mb-6">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-gray-300 text-sm font-light italic leading-relaxed tracking-wide mb-8">
+                            "Being an NRI investor based in London, transaction trust was my primary focus. Skyline Realty delivered exceptional transparency during my Lutyens farmhouse procurement. Absolute professionals."
+                        </p>
+                    </div>
+                    <div class="border-t border-white/5 pt-4 flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-dark-600 flex items-center justify-center font-bold text-gold-300 text-sm">AS</div>
+                        <div>
+                            <h4 class="text-white text-xs font-semibold uppercase tracking-wider">Aman Sharma</h4>
+                            <p class="text-[10px] text-gray-500">NRI Investor, Venture Partner</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-gold-300 text-xs gap-1 mb-6">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-gray-300 text-sm font-light italic leading-relaxed tracking-wide mb-8">
+                            "Their access to off-market premium listings in Delhi NCR is exceptional. Found our architectural dream penthouse through their signature concierge service within weeks."
+                        </p>
+                    </div>
+                    <div class="border-t border-white/5 pt-4 flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-dark-600 flex items-center justify-center font-bold text-gold-300 text-sm">PM</div>
+                        <div>
+                            <h4 class="text-white text-xs font-semibold uppercase tracking-wider">Priya Mehra</h4>
+                            <p class="text-[10px] text-gray-500">Luxury Homeowner, Creative Director</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-20 sm:py-32 bg-dark-900">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-gold-300 font-semibold tracking-[0.3em] text-xs uppercase block mb-3">Information Center</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-light text-white mb-4">
+                    Frequently Asked <span class="italic font-normal text-gold-300">Questions</span>
+                </h2>
+                <div class="w-16 h-[1px] bg-gold-300 mx-auto mt-6"></div>
+            </div>
+
+            <div class="space-y-4">
+                <div class="glass border border-white/5">
+                    <button class="w-full text-left p-6 flex items-center justify-between focus:outline-none faq-btn">
+                        <span class="font-serif text-base sm:text-lg text-white font-medium pr-4">What exclusive zones do you focus on in Delhi NCR?</span>
+                        <i class="fas fa-chevron-down text-gold-300 text-xs transition-transform duration-300"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out faq-content">
+                        <p class="p-6 pt-0 text-xs sm:text-sm text-gray-400 font-light tracking-wide leading-relaxed border-t border-white/5">
+                            We focus predominantly on elite, high-value catchments including Lutyens, Vasant Vihar, and Shanti Niketan in New Delhi; Golf Course Road and DLF Phase 1-5 in Gurugram; and prime commercial sectors across Noida.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="glass border border-white/5">
+                    <button class="w-full text-left p-6 flex items-center justify-between focus:outline-none faq-btn">
+                        <span class="font-serif text-base sm:text-lg text-white font-medium pr-4">Do you provide full investment legal compliance frameworks for NRIs?</span>
+                        <i class="fas fa-chevron-down text-gold-300 text-xs transition-transform duration-300"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out faq-content">
+                        <p class="p-6 pt-0 text-xs sm:text-sm text-gray-400 font-light tracking-wide leading-relaxed border-t border-white/5">
+                            Yes. Skyline Realty provides fully integrated legal structuring for global NRI investors. This includes streamlining NRE/NRO banking compliance parameters, legal title verifications, FEMA guidelines, and repatriation structures.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="glass border border-white/5">
+                    <button class="w-full text-left p-6 flex items-center justify-between focus:outline-none faq-btn">
+                        <span class="font-serif text-base sm:text-lg text-white font-medium pr-4">Are all property listings on your platform verified?</span>
+                        <i class="fas fa-chevron-down text-gold-300 text-xs transition-transform duration-300"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out faq-content">
+                        <p class="p-6 pt-0 text-xs sm:text-sm text-gray-400 font-light tracking-wide leading-relaxed border-t border-white/5">
+                            Absolutely. Every residential or commercial asset in our ultra-premium portfolio undergoes extensive due diligence checkmarks, covering legal title verification, RERA approvals, and freedom from encumbrances.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="glass border border-white/5">
+                    <button class="w-full text-left p-6 flex items-center justify-between focus:outline-none faq-btn">
+                        <span class="font-serif text-base sm:text-lg text-white font-medium pr-4">How do I arrange a private site layout visit?</span>
+                        <i class="fas fa-chevron-down text-gold-300 text-xs transition-transform duration-300"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out faq-content">
+                        <p class="p-6 pt-0 text-xs sm:text-sm text-gray-400 font-light tracking-wide leading-relaxed border-t border-white/5">
+                            You can easily schedule a premium site visit by connecting directly via our WhatsApp portal or completing the custom digital inquiry form. A dedicated Senior Relationship Manager will arrange an executive tour tailored around your schedule.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 sm:py-32 bg-dark-800 border-t border-white/5 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+                
+                <div class="lg:col-span-5 flex flex-col justify-between">
+                    <div>
+                        <span class="text-gold-300 font-semibold tracking-[0.3em] text-xs uppercase block mb-3">Connect With Us</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-light text-white mb-6 leading-tight">
+                            Begin Your <br><span class="italic font-normal text-gold-300">Luxury Journey</span>
+                        </h2>
+                        <p class="text-gray-400 text-sm font-light tracking-wide leading-relaxed mb-10">
+                            Connect with our private real estate concierge desk today for unmatched service.
+                        </p>
+
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-4">
+                                <div class="w-10 h-10 glass flex items-center justify-center text-gold-300 text-sm"><i class="fas fa-phone-alt"></i></div>
+                                <div>
+                                    <p class="text-[10px] uppercase tracking-widest text-gray-500 font-bold">Call Concierge</p>
+                                    <a href="tel:+919999999999" class="text-white hover:text-gold-300 font-medium text-sm sm:text-base transition-colors">+91 99999 99999</a>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-10 h-10 glass flex items-center justify-center text-gold-300 text-sm"><i class="fas fa-envelope"></i></div>
+                                <div>
+                                    <p class="text-[10px] uppercase tracking-widest text-gray-500 font-bold">Official Correspondence</p>
+                                    <a href="mailto:concierge@skylinerealty.in" class="text-white hover:text-gold-300 font-medium text-sm sm:text-base transition-colors">concierge@skylinerealty.in</a>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-10 h-10 glass flex items-center justify-center text-gold-300 text-sm"><i class="fas fa-map-marker-alt"></i></div>
+                                <div>
+                                    <p class="text-[10px] uppercase tracking-widest text-gray-500 font-bold">Corporate Headquarters</p>
+                                    <p class="text-white font-medium text-sm sm:text-base">Level 18, Horizon Center, Golf Course Road, Gurugram, Delhi NCR</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-12 pt-8 border-t border-white/5">
+                        <a href="https://wa.me/919999999999?text=Hello,%20I%20would%20like%20to%20consult%20with%20a%20luxury%20expert%20at%20Skyline%20Realty." 
+                           target="_blank" 
+                           rel="noopener"
+                           class="inline-flex items-center justify-center gap-3 bg-[#25D366] text-white font-semibold text-xs uppercase tracking-widest px-8 py-4 w-full sm:w-auto hover:brightness-110 transition-all duration-300">
+                            <i class="fab fa-whatsapp text-lg"></i> Instant WhatsApp Consultation
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-8">
+                    <div class="glass p-8 sm:p-10 border border-white/5">
+                        <h3 class="font-serif text-xl font-normal text-white mb-6 uppercase tracking-wider">Premium Consultation Request</h3>
+                        <form id="inquiry-form" class="space-y-5" onsubmit="handleFormSubmit(event)">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label class="block text-[10px] uppercase tracking-widest text-gray-400 mb-2 font-semibold">Full Name *</label>
+                                    <input type="text" required class="w-full bg-dark-900 border border-white/15 px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-300 transition-colors rounded-none" placeholder="John Doe">
+                                </div>
+                                <div>
+                                    <label class="block text-[10px] uppercase tracking-widest text-gray-400 mb-2 font-semibold">Phone Number *</label>
+                                    <input type="tel" required class="w-full bg-dark-900 border border-white/15 px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-300 transition-colors rounded-none" placeholder="+91 99999 99999">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-[10px] uppercase tracking-widest text-gray-400 mb-2 font-semibold">Email Address *</label>
+                                <input type="email" required class="w-full bg-dark-900 border border-white/15 px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-300 transition-colors rounded-none" placeholder="john@example.com">
+                            </div>
+                            <div>
+                                <label class="block text-[10px] uppercase tracking-widest text-gray-400 mb-2 font-semibold">Interested Asset Class</label>
+                                <select class="w-full bg-dark-900 border border-white/15 px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-300 transition-colors rounded-none">
+                                    <option value="villa">Luxury Villas</option>
+                                    <option value="apartment">Premium Apartments</option>
+                                    <option value="floor">Bespoke Builder Floors</option>
+                                    <option value="commercial">Commercial Spaces / Offices</option>
+                                    <option value="farmhouse">Elite Farmhouses</option>
+                                    <option value="plot">Strategic Plots / Land Banks</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-[10px] uppercase tracking-widest text-gray-400 mb-2 font-semibold">Custom Message / Requirements</label>
+                                <textarea rows="4" class="w-full bg-dark-900 border border-white/15 px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-300 transition-colors rounded-none placeholder-gray-600" placeholder="Describe your preferred location, configurations, or budget..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full gold-gradient text-black font-bold text-xs uppercase tracking-widest py-4 hover:brightness-110 transition-all duration-300">
+                                Submit Confidential Inquiry
+                            </button>
+                        </form>
+                        <div id="form-success" class="hidden mt-4 p-4 bg-emerald-950/50 border border-emerald-500/30 text-emerald-400 text-xs tracking-wide text-center">
+                            Thank you. Your premium consultation request has been received. Our luxury desk will connect shortly.
+                        </div>
+                    </div>
+
+                    <div class="h-64 bg-dark-900 relative group overflow-hidden border border-white/5">
+                        <div class="absolute inset-0 bg-dark-900 opacity-40 mix-blend-saturation z-10 pointer-events-none"></div>
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.9701700936657!2d77.09873307612269!3d28.449108192329383!2m3!1f0!2f0!3f0!3m2!1i1020!2i768!4f13.1!3m3!1m2!1m3!1s0x390d18edd0787e2b%3A0xa19fb7ee23668f44!2sOne%20Horizon%20Center!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                            class="w-full h-full border-0 grayscale invert filter contrast-125" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Skyline Realty Corporate Location Map">
+                        </iframe>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark-900 border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <a href="#" class="flex flex-col tracking-wider mb-6">
+                        <span class="font-serif text-2xl font-bold text-white tracking-widest leading-none">SKYLINE</span>
+                        <span class="text-[9px] font-sans tracking-[0.4em] text-gold-300 font-semibold mt-1">REALTY</span>
+                    </a>
+                    <p class="text-gray-500 text-xs font-light leading-relaxed mb-6">
+                        Delhi NCR's preeminent consultant for ultra-premium living assets and institutional real estate asset portfolios.
+                    </p>
+                    <div class="flex space-x-4 text-gray-500 text-sm">
+                        <a href="#" class="hover:text-gold-300 transition-colors" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="hover:text-gold-300 transition-colors" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-gold-300 transition-colors" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="hover:text-gold-300 transition-colors" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-sm font-semibold uppercase tracking-wider text-white mb-6">Asset Portfolio</h4>
+                    <ul class="space-y-3 text-xs text-gray-500 tracking-wide">
+                        <li><a href="#properties" class="hover:text-gold-300 transition-colors">Luxury Villas Portfolio</a></li>
+                        <li><a href="#properties" class="hover:text-gold-300 transition-colors">Premium Sky Penthouses</a></li>
+                        <li><a href="#properties" class="hover:text-gold-300 transition-colors">Bespoke Residential Floors</a></li>
+                        <li><a href="#properties" class="hover:text-gold-300 transition-colors">Grade-A Commercial Retail</a></li>
+                        <li><a href="#properties" class="hover:text-gold-300 transition-colors">Elite Country Farmhouses</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-sm font-semibold uppercase tracking-wider text-white mb-6">Strategic Regions</h4>
+                    <ul class="space-y-3 text-xs text-gray-500 tracking-wide">
+                        <li><a href="#properties" class="hover:text-gold-300 transition-colors">Lutyens Delhi Elite</a></li>
+                        <li><a href="#properties" class="hover:text-gold-300 transition-colors">Golf Course Road Hub</a></li>
+                        <li><a href="#properties" class="hover:text-gold-300 transition-colors">DLF Phase II & V Premium</a></li>
+                        <li><a href="#properties" class="hover:text-gold-300 transition-colors">Noida Expressway Institutional</a></li>
+                        <li><a href="#properties" class="hover:text-gold-300 transition-colors">Sohna High-Growth Clusters</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-sm font-semibold uppercase tracking-wider text-white mb-6">Sovereign Desk</h4>
+                    <p class="text-gray-500 text-xs font-light leading-relaxed mb-4">
+                        Subscribe to receive confidential private placement catalogs and off-market investment alerts.
+                    </p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your corporate email" class="w-full bg-dark-800 text-xs text-white border border-white/10 px-4 py-3 focus:outline-none focus:border-gold-300 rounded-none">
+                        <button class="gold-gradient px-4 text-black text-xs font-bold uppercase transition-transform active:scale-95" aria-label="Subscribe">&rarr;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/5 pt-8 text-center md:flex md:items-center md:justify-between text-[10px] text-gray-600 tracking-wider font-light">
+                <p>&copy; 2026 Skyline Realty Enterprise. All Rights Reserved. RERA Registration No: RC/REP/HARERA/GGM/2022/OFFICIAL</p>
+                <div class="flex justify-center space-x-6 mt-4 md:mt-0 uppercase">
+                    <a href="#" class="hover:text-gold-300 transition-colors">Privacy Charter</a>
+                    <a href="#" class="hover:text-gold-300 transition-colors">Transaction Terms</a>
+                    <a href="#" class="hover:text-gold-300 transition-colors">RERA Disclosures</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        // Header styling animation switch on user scrolling
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 40) {
+                header.classList.remove('py-2', 'sm:py-4', 'bg-transparent');
+                header.classList.add('shadow-xl', 'bg-dark-900/95');
+            } else {
+                header.classList.add('py-2', 'sm:py-4');
+                header.classList.remove('shadow-xl', 'bg-dark-900/95');
+            }
+        });
+
+        // Mobile responsive hamburger navigation toggler 
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if(mobileMenu.classList.contains('hidden')) {
+                menuIcon.className = 'fas fa-bars text-xl';
+            } else {
+                menuIcon.className = 'fas fa-times text-xl';
+            }
+        });
+
+        // Close mobile nav layout panel when selecting link vectors
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.add('hidden');
+                menuIcon.className = 'fas fa-bars text-xl';
+            });
+        });
+
+        // Multi-category filtering controller logic for real estate cards
+        const filterButtons = document.querySelectorAll('#property-filters button');
+        const propertyCards = document.querySelectorAll('#property-grid > div');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Clear active states on all selection triggers
+                filterButtons.forEach(b => {
+                    b.className = "px-5 py-2.5 text-xs font-semibold uppercase tracking-wider rounded-none transition-all glass text-gray-400 hover:text-white";
+                });
+                // Assign highlighted gold design system signature style to selected trigger
+                btn.className = "px-5 py-2.5 text-xs font-semibold uppercase tracking-wider rounded-none transition-all glass gold-gradient text-black";
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                propertyCards.forEach(card => {
+                    if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Interactive UI Accordion controller logic for high-end FAQs layout
+        const faqBtns = document.querySelectorAll('.faq-btn');
+        faqBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const content = btn.nextElementSibling;
+                const icon = btn.querySelector('i');
+                
+                // Toggle present target state view matrix
+                if (content.style.maxHeight && content.style.maxHeight !== '0px') {
+                    content.style.maxHeight = '0px';
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    // Reset all other layout sibling nodes first to preserve space cleanliness
+                    document.querySelectorAll('.faq-content').forEach(c => c.style.maxHeight = '0px');
+                    document.querySelectorAll('.faq-btn i').forEach(i => i.style.transform = 'rotate(0deg)');
+                    
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+
+        // Enterprise CRO Form submission simulator logic
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const form = document.getElementById('inquiry-form');
+            const successBox = document.getElementById('form-success');
+            
+            // Simulating API loading states gracefully
+            form.style.opacity = '0.5';
+            
+            setTimeout(() => {
+                form.reset();
+                form.style.opacity = '1';
+                successBox.classList.remove('hidden');
+                
+                // Automatically sweep message alert box state
+                setTimeout(() => {
+                    successBox.classList.add('hidden');
+                }, 6000);
+            }, 1200);
+        }
+    </script>
+</body>
+</html>
